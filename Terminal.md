@@ -1,12 +1,10 @@
-# Terminal Object
-
-## What is a terminal?
+# What is a terminal?
 
 Terminal is a object with you can import from lib, or get in second parameters on handles of project.
 
-## Getting Start
+# Getting Start
 
-### Importing in your project
+## Importing in your project
 
 ```typescript
 import { terminal } from "cowmand";
@@ -22,9 +20,9 @@ program.use((context, terminal: Terminal) => {
 })
 ```
 
-## Properties
+# Properties
 
-### terminal.log -> return terminal
+## terminal.log -> return terminal
 Log is to you print a simple message on terminal.
 
 Example:
@@ -51,7 +49,7 @@ program.use((context, terminal: Terminal) => {
 })
 ```
 
-### terminal.error -> return terminal
+## terminal.error -> return terminal
 Error you can use to print a error for your user on terminal.
 
 Example:
@@ -69,7 +67,7 @@ program.use((context, terminal: Terminal) => {
 })
 ```
 
-### terminal.table -> return terminal
+## terminal.table -> return terminal
 You can print an array of items in a table viewer.
 
 Example:
@@ -94,7 +92,7 @@ program.use((context, terminal: Terminal) => {
 })
 ```
 
-### terminal.end -> return process.exit(0)
+## terminal.end -> return process.exit(0)
 This property ends the program, you need use on can finish.
 
 You can use direct after .log, .error and .table, or use only terminal.end().
@@ -136,7 +134,7 @@ program.use((context, terminal: Terminal) => {
 })
 ```
 
-### terminal.loading
+## terminal.loading
 You can use to print a loading on terminal.
 
 ```typescript
@@ -159,7 +157,7 @@ program.use(async (context, terminal: Terminal) => {
 })
 ```
 
-### terminal.ask -> Promise of string
+## terminal.ask -> Promise of string
 When you can ask a question to user or your user need add an information on an input, you can use this terminal property.
 
 Example:
