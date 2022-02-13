@@ -64,9 +64,6 @@ program.command(['me'], GuardLogin, (context, terminal) => {
 program.start();
 ```
 
-## Docs
-  **Terminal** [Docs](/docs/Terminal.md)
-
 ****
 This project is under the MIT license. See the [LICENSE][license-link] file for more details.
 
